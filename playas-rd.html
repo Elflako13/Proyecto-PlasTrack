@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PlasTrack — Gestión de Playas Dominicanas</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:ital,wght@0,400;0,500;1,400&family=Lora:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">Plas<span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 55" class="logo-palm" fill="currentColor" aria-hidden="true"><path d="M14,55 C14,44 14,33 15,22 L17,22 C16,33 16,44 17,55Z"/><path d="M15,22 C14,16 13,10 14,5 C15,4 17,4 17,5 C17,10 17,16 17,22Z"/><path d="M15,22 C10,20 5,18 0,20 C0,18 1,16 2,16 C8,15 14,18 16,21Z"/><path d="M15,22 C11,17 8,12 6,8 C7,7 9,7 10,8 C12,12 15,17 16,21Z"/><path d="M17,22 C22,20 27,18 32,20 C32,18 31,16 30,16 C24,15 18,18 16,21Z"/><path d="M17,22 C21,17 24,12 26,8 C25,7 23,7 22,8 C20,12 17,17 16,21Z"/></svg></span>rack</div>
+  <ul class="nav-links">
+    <li><a href="#intro">Proyecto</a></li>
+    <li><a href="#math">Matemáticas</a></li>
+    <li><a href="#calc">Calculadora</a></li>
+    <li><a href="#playas">Playas</a></li>
+    <li><a href="#alcance">Alcance</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <h1>Optimizando<span>el Caribe</span></h1>
+  <p class="hero-sub">
+    PlasTrack aplica cálculo integral para predecir la acumulación de plástico en el tiempo, permitiendo programar limpiezas en el momento óptimo, justo antes de que el problema se agrave.
+  </p>
+  <div class="scroll-hint">Explorar</div>
+  <svg class="wave-svg" viewBox="0 0 1200 80" fill="none" preserveAspectRatio="none">
+    <path d="M0,40 C200,10 400,70 600,40 C800,10 1000,70 1200,40 L1200,80 L0,80 Z" fill="#1a8fa0"/>
+  </svg>
+</section>
+
+<!-- INTRO -->
+<section class="about-section" id="intro">
+  <div class="observe-me">
+    <div class="section-label">I. Introducción</div>
+    <h2 class="section-title">El problema plástico de nuestras costas</h2>
+    <p class="section-body">
+      Las playas dominicanas reciben toneladas de plástico cada año, afectando ecosistemas, turismo y comunidades costeras. Las limpiezas se hacen reactivamente, cuando la acumulación ya es visible, desperdiciando recursos y esfuerzos.
+    </p>
+  </div>
+  <div class="about-grid" style="margin-top:3rem">
+    <div class="about-card observe-me">
+      <h3>Nuestra Solución</h3>
+      <p>PlasTrack nace de la necesidad de optimizar los esfuerzos de limpieza en nuestras costas. En lugar de actuar reactivamente cuando la acumulación ya es evidente, proponemos un enfoque proactivo: calcular matemáticamente cuándo una playa alcanzará un nivel crítico de plástico y programar la limpieza justo antes de ese punto.</p>
+    </div>
+    <div class="about-card observe-me">
+      <h3>Objetivo General</h3>
+      <p>Desarrollar una plataforma web interactiva que utilice la integral definida para estimar la acumulación de residuos en playas dominicanas, visualizar proyecciones y recomendar fechas óptimas para jornadas de limpieza.</p>
+    </div>
+    <div class="about-card observe-me">
+      <h3>Beneficios Clave</h3>
+      <p><strong>Optimización de recursos:</strong> Saber exactamente cuándo limpiar evita jornadas innecesarias.<br><br>
+      <strong>Base científica:</strong> Las decisiones se toman con respaldo matemático, no con suposiciones.<br><br>
+      <strong>Accesibilidad:</strong> Cualquier persona con datos básicos puede usar el modelo, sin necesidad de ser experto en cálculo.<br><br>
+      <strong>Escalabilidad:</strong> El modelo puede adaptarse a más playas y a otros tipos de residuos.</p>
+    </div>
+    <div class="about-card observe-me">
+      <h3>Visión a Largo Plazo</h3>
+      <p>Lo que inicia como un proyecto académico del ITLA podría escalar hacia una herramienta adoptada por municipios, ONGs ambientales y el Ministerio de Medio Ambiente, pasando de gestión reactiva a planificación basada en datos.</p>
+    </div>
+  </div>
+</section>
+
+<!-- MATH -->
+<section class="math-section" id="math">
+  <div class="observe-me">
+    <div class="section-label">III. Matemáticas Involucradas</div>
+    <h2 class="section-title" style="color:var(--white)">La Integral Definida como herramienta ambiental</h2>
+    <p class="section-body" style="color:var(--mist)">
+      El corazón de PlasTrack es la <strong style="color:var(--wave)">Integral Definida como Área Bajo la Curva</strong>. Al modelar la tasa diaria de llegada de plásticos como función continua f(t), podemos calcular la acumulación total en cualquier intervalo de tiempo y determinar el momento óptimo para actuar.
+    </p>
+  </div>
+
+  <div class="math-formula-box observe-me" style="margin-top:2.5rem">
+    <div class="formula-main">Plástico Total = ∫ₐᵇ f(t) dt</div>
+    <div class="formula-legend">
+      <span>f(t)</span> = tasa de llegada de plástico (kg/día)<br>
+      <span>t</span> = tiempo en días<br>
+      <span>[a, b]</span> = intervalo de análisis<br>
+      <span>∫ₐᵇ</span> = acumulación total en ese período
+    </div>
+  </div>
+
+  <div style="display:grid; grid-template-columns:1fr 1fr; gap:1.5rem; max-width:900px; margin-top:2rem">
+    <div class="example-box observe-me">
+      <h4>🏖️ Ejemplo 1 — Tasa Constante (Boca Chica)</h4>
+      <p>Llegan 5 kg de plástico por día de manera constante. ¿Cuánto se acumulará en 20 días?</p>
+      <code>f(t) = 5 kg/día</code>
+      <code>∫₀²⁰ 5 dt = 5 × 20 = <strong style="color:var(--white)">100 kg</strong></code>
+      <p style="margin-top:0.5rem">Si 100 kg es el límite crítico, el <strong style="color:var(--white)">día 20</strong> sería el momento ideal para organizar la limpieza.</p>
+    </div>
+    <div class="example-box observe-me">
+      <h4>📈 Ejemplo 2 — Tasa Lineal (Temporada Alta)</h4>
+      <p>En temporada alta la llegada aumenta cada día: f(t) = 3t kg/día. ¿Acumulación en 7 días?</p>
+      <code>∫₀⁷ 3t dt = 3 × [t²/2]₀⁷</code>
+      <code>= 3 × 24.5 = <strong style="color:var(--white)">73.5 kg</strong></code>
+      <p style="margin-top:0.5rem">Aunque el día 1 solo llegaron 3 kg, para el día 7 la tasa ya es de <strong style="color:var(--white)">21 kg/día</strong>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CALCULATOR -->
+<section class="calc-section" id="calc">
+  <div class="observe-me">
+    <div class="section-label">Herramienta Interactiva</div>
+    <h2 class="section-title">Calculadora de Acumulación</h2>
+    <p class="section-body">
+      Ingresa los parámetros de tu playa y calcula cuánto plástico se habrá acumulado para una fecha objetivo.
+    </p>
+  </div>
+
+  <div class="calc-grid">
+    <div class="calc-panel observe-me">
+      <h3>⚙️ Parámetros de Entrada</h3>
+
+      <div class="field-group">
+        <label>Playa</label>
+        <select id="playa">
+          <option value="">— Seleccionar —</option>
+          <option value="8">Playa Boca Chica (8 kg/día)</option>
+          <option value="12">Playa Guayacanes (12 kg/día)</option>
+          <option value="custom">Personalizado</option>
+        </select>
+      </div>
+
+      <div class="field-group" id="custom-rate-group" style="display:none">
+        <label>Tasa inicial (kg/día)</label>
+        <input type="number" id="custom-rate" min="0" step="0.5" placeholder="ej. 10">
+      </div>
+
+      <div class="field-group">
+        <label>Tipo de función</label>
+        <div class="radio-group">
+          <div class="radio-btn active" onclick="setFn(this,'constante')">Constante</div>
+          <div class="radio-btn" onclick="setFn(this,'lineal')">Lineal (crece)</div>
+          <div class="radio-btn" onclick="setFn(this,'sinusoidal')">Sinusoidal</div>
+        </div>
+      </div>
+
+      <div class="field-group" id="slope-group" style="display:none">
+        <label>Pendiente m (kg/día²)</label>
+        <input type="number" id="slope" min="0" step="0.1" value="0.5" placeholder="ej. 0.5">
+      </div>
+
+      <div class="field-group">
+        <label>Días desde última limpieza (a)</label>
+        <input type="number" id="dia-inicio" min="0" value="0" placeholder="0">
+      </div>
+
+      <div class="field-group">
+        <label>Días a proyectar (b)</label>
+        <input type="number" id="dia-fin" min="1" value="30" placeholder="30">
+      </div>
+
+      <button class="calc-btn" onclick="calcular()">Calcular Acumulación ∫</button>
+
+      <div class="result-box" id="result-box">
+        <div>
+          <span class="result-number" id="result-num">—</span>
+          <span class="result-unit">kg plástico</span>
+        </div>
+        <div class="result-label" id="result-label"></div>
+        <div class="result-formula" id="result-formula"></div>
+        <div style="margin-top:1rem; padding-top:1rem; border-top:1px solid #dde8ed;">
+          <div class="result-label" id="result-rec"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="chart-panel observe-me">
+      <h3>📈 Visualización — Área Bajo la Curva</h3>
+      <canvas id="myChart" style="width:100%; max-height:380px"></canvas>
+      <div class="chart-placeholder" id="chart-placeholder">
+        Ingresa parámetros y calcula para ver la gráfica
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BEACHES -->
+<section class="beaches-section" id="playas">
+  <div class="observe-me">
+    <div class="section-label">Playas Piloto</div>
+    <h2 class="section-title">Sitios de análisis prioritarios</h2>
+    <p class="section-body">El proyecto se enfoca en 2 playas piloto con distintos niveles de afluencia y contaminación, representativas del litoral sur dominicano.</p>
+  </div>
+
+  <div class="beaches-grid beaches-grid--two">
+    <div class="beach-card observe-me">
+      <div class="beach-icon">🏖️</div>
+      <div class="beach-name">Playa Boca Chica</div>
+      <div class="beach-region">La Caleta, Santo Domingo Este</div>
+      <div class="beach-rate">Tasa estimada: <strong>~8 kg/día</strong><br>Alta afluencia turística y local. Playa principal del proyecto piloto. Sede del ITLA.</div>
+    </div>
+    <div class="beach-card observe-me">
+      <div class="beach-icon">🌊</div>
+      <div class="beach-name">Playa Guayacanes</div>
+      <div class="beach-region">San Pedro de Macorís</div>
+      <div class="beach-rate">Tasa estimada: <strong>~12 kg/día</strong><br>Acumulación marcada por corrientes costeras del este. Segunda playa piloto del proyecto.</div>
+    </div>
+  </div>
+</section>
+
+<!-- SCOPE -->
+<section class="scope-section" id="alcance">
+  <div class="observe-me">
+    <div class="section-label">II. Descripción del Proyecto</div>
+    <h2 class="section-title">Alcance del Proyecto</h2>
+  </div>
+  <div class="scope-grid">
+    <div class="scope-item observe-me">
+      <span class="scope-icon">🗺️</span>
+      <div class="scope-label">Geográfico</div>
+      <div class="scope-value">Boca Chica y Guayacanes</div>
+    </div>
+    <div class="scope-item observe-me">
+      <span class="scope-icon">📅</span>
+      <div class="scope-label">Temporal</div>
+      <div class="scope-value">Proyecciones a 3–6 meses</div>
+    </div>
+    <div class="scope-item observe-me">
+      <span class="scope-icon">💻</span>
+      <div class="scope-label">Técnico</div>
+      <div class="scope-value">HTML · CSS · JS básico</div>
+    </div>
+    <div class="scope-item observe-me">
+      <span class="scope-icon">∫</span>
+      <div class="scope-label">Matemático</div>
+      <div class="scope-value">Integral definida para acumulación total</div>
+    </div>
+    <div class="scope-item observe-me">
+      <span class="scope-icon">🌿</span>
+      <div class="scope-label">Usuario Final</div>
+      <div class="scope-value">ONGs, municipios, estudiantes, voluntarios</div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="logo">Plas<span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 55" class="logo-palm" fill="currentColor" aria-hidden="true"><path d="M14,55 C14,44 14,33 15,22 L17,22 C16,33 16,44 17,55Z"/><path d="M15,22 C14,16 13,10 14,5 C15,4 17,4 17,5 C17,10 17,16 17,22Z"/><path d="M15,22 C10,20 5,18 0,20 C0,18 1,16 2,16 C8,15 14,18 16,21Z"/><path d="M15,22 C11,17 8,12 6,8 C7,7 9,7 10,8 C12,12 15,17 16,21Z"/><path d="M17,22 C22,20 27,18 32,20 C32,18 31,16 30,16 C24,15 18,18 16,21Z"/><path d="M17,22 C21,17 24,12 26,8 C25,7 23,7 22,8 C20,12 17,17 16,21Z"/></svg></span>rack</div>
+  <div class="footer-team">
+    <p class="footer-team-title">Equipo Desarrollador</p>
+    <p>Fernanda Caraballo · Isaac Acosta · Roy Smerlyn Ramírez<br>Joharlyn González Zabala · Gerald Manuel Lara · Abel Enrique Pepen</p>
+  </div>
+  <p>Instituto Tecnológico de las Américas (ITLA)<br>Cálculo Integral · Sección 5 · Docente: Luis David Mercedes<br>La Caleta, Boca Chica · Proyecto Académico C1 2026</p>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
